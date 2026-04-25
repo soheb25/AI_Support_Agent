@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-sarvam
+sarvamai
+langchain-huggingface
+sentence-transformers
+pydantic
+faiss-cpu
+tavily-python
+python-dotenv
+pytest
+langchain-community
